@@ -10,6 +10,8 @@
 
 A comprehensive cybersecurity platform that combines task management with advanced threat detection capabilities, powered by the ELK Stack (Elasticsearch, Logstash, Kibana) for real-time security monitoring and APT (Advanced Persistent Threat) detection.
 
+> Link to presentation: https://www.figma.com/slides/MKYJdrXA2fNDqcKiPsQE7l/Sentinel
+
 ## 🛡️ Key Features
 
 ### Security Monitoring
